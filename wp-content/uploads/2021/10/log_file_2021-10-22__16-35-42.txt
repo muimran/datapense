@@ -1,0 +1,57 @@
+
+---Downloaded files---
+The import files for: OnePage Version 8 were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = https://areteanalytica.com
+Data file = /home/u710700717/domains/areteanalytica.com/public_html/wp-content/uploads/2021/10/demo-content-import-file_2021-10-22__16-35-42.xml
+Widget file = /home/u710700717/domains/areteanalytica.com/public_html/wp-content/uploads/2021/10/demo-widgets-import-file_2021-10-22__16-35-42.json
+Customizer file = /home/u710700717/domains/areteanalytica.com/public_html/wp-content/uploads/2021/10/demo-customizer-import-file_2021-10-22__16-35-42.dat
+Redux files:
+anada_options -> /home/u710700717/domains/areteanalytica.com/public_html/wp-content/uploads/2021/10/demo-redux-import-file_0-2021-10-22__16-35-42.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Main Sidebar : 
+
+Search - No Title - Widget already exists
+Recent Posts - No Title - Widget already exists
+Recent Comments - No Title - Widget already exists
+Archives - No Title - Widget already exists
+Categories - No Title - Widget already exists
+Meta - No Title - Widget already exists
+
+
+
+---Importing Redux settings---
+Redux settings import for: anada_options finished successfully!
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
